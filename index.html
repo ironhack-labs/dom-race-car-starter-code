@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <title>Island Racer</title>
+  </head>
+  <body>
+    <main>
+      <!-- #start-screen is shown when the page loads -->
+      <div id="start-screen">
+        <img src="./images/logo.png" alt="" class="logo-img" />
+        <br />
+        <button id="start-button" class="btn">Start Game</button>
+        <p>Use the left and right arrow to control the car!</p>
+        <img src="./images/arrows.png" alt="" class="arrows-img" />
+      </div>
+
+      <!-- #game-screen is initially hidden using CSS style display: none -->
+      <div id="game-screen">
+        <div>
+          <h2>Stats</h2>
+          <p>Score: <span id="score">0</span></p>
+          <p>Lives: <span id="lives">3</span></p>
+        </div>
+        <!-- #game-box is the box where the game happens (the road) -->
+        <div id="game-box"></div>
+      </div>
+
+      <!-- #game-over-screen is initially hidden using CSS style display: none -->
+      <div id="game-over-screen">
+        <img src="./images/logo.png" alt="" class="logo-img" />
+        <h1>Game Over</h1>
+        <br />
+        <button id="restart-button" class="btn">Restart</button>
+      </div>
+    </main>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>
